@@ -1,6 +1,6 @@
 # Awesome Quorum with stars
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 543,889 | 🐛 103 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,335 | 🐛 103 | 📅 2026-09-02
 
 A curated list of awesome softwares, libraries, tools, articles, educational resources, discussion channels and more to build on [ConsenSys Quorum](https://consensys.net/quorum/)
 
@@ -44,7 +44,7 @@ Contributions to this list are wery welcome :dolphin: You can add links through 
 ### Enterprise Ethereum Client
 
 * [GoQuorum](https://github.com/ConsenSys/quorum) ⚠️ Archived - Enterprise Ethereum client, fork of Go-Ethereum (aka Geth), compatible with permissioned networks and widely used in production
-* [Hyperledger Besu](https://github.com/hyperledger/besu) ⭐ 1,873 | 🐛 275 | 🌐 Java | 📅 2026-11-27 - Enterprise Ethereum client written in Java under Apache 2.0 license, compatible with both public and permissioned networks
+* [Hyperledger Besu](https://github.com/hyperledger/besu) ⭐ 1,874 | 🐛 278 | 🌐 Java | 📅 2026-11-28 - Enterprise Ethereum client written in Java under Apache 2.0 license, compatible with both public and permissioned networks
 
 ### Private Transaction Manager
 
@@ -66,7 +66,7 @@ Contributions to this list are wery welcome :dolphin: You can add links through 
 
 ### Libraries
 
-* [web3j-quorum](https://github.com/web3j/web3j-quorum) ⭐ 120 | 🐛 1 | 🌐 Java | 📅 2023-05-16 - An extension to web3j providing support for Quorum APIs
+* [web3j-quorum](https://github.com/web3j/web3j-quorum) ⭐ 119 | 🐛 1 | 🌐 Java | 📅 2023-05-16 - An extension to web3j providing support for Quorum APIs
 * [Web3Quorum](https://github.com/chainstack/web3quorum) ⚠️ Archived - A web3py extension that supports Quorum APIs: Raft and Istanbul.
 * [Quorum-toolbox](https://github.com/chainstack/quorum-toolbox) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2020-05-28 - Tools and scripts for Quorum configuration.
 * [Truffle with Quorum](https://www.trufflesuite.com/docs/truffle/distributed-ledger-support/working-with-quorum) - Truffle supports development with Quorum, a version of Ethereum that adds new features on top of what Ethereum already provides
@@ -145,7 +145,7 @@ Contributions to this list are wery welcome :dolphin: You can add links through 
 ## Contribute
 
 * [Contribute to GoQuorum](https://github.com/ConsenSys/quorum/blob/master/.github/CONTRIBUTING.md) ⚠️ Archived
-* [Contribute to Besu](https://github.com/hyperledger/besu/blob/master/CONTRIBUTING.md) ⭐ 1,873 | 🐛 275 | 🌐 Java | 📅 2026-11-27
+* [Contribute to Besu](https://github.com/hyperledger/besu/blob/master/CONTRIBUTING.md) ⭐ 1,874 | 🐛 278 | 🌐 Java | 📅 2026-11-28
 
 ## Community
 
@@ -234,4 +234,4 @@ Contributions to this list are wery welcome :dolphin: You can add links through 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._

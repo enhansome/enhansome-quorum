@@ -21,7 +21,7 @@
                 "open_issues": 0,
                 "owner": "Consensys-inc-archive",
                 "repo": "quorum",
-                "stars": 4761,
+                "stars": 4760,
                 "topics": [
                   "blockchain",
                   "consensus",
@@ -51,11 +51,11 @@
                 "id": 206414745,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T14:13:47Z",
-                "open_issues": 275,
+                "last_commit": "2026-11-28T16:45:46Z",
+                "open_issues": 278,
                 "owner": "besu-eth",
                 "repo": "besu",
-                "stars": 1873,
+                "stars": 1874,
                 "topics": [
                   "besu",
                   "blockchain",
@@ -89,7 +89,7 @@
                 "open_issues": 0,
                 "owner": "Consensys-inc-archive",
                 "repo": "tessera",
-                "stars": 195,
+                "stars": 194,
                 "topics": [
                   "blockchain",
                   "encryption",
@@ -319,7 +319,7 @@
                 "open_issues": 1,
                 "owner": "web3j",
                 "repo": "web3j-quorum",
-                "stars": 120,
+                "stars": 119,
                 "topics": [
                   "ethereum",
                   "java",
@@ -545,7 +545,7 @@
                 "open_issues": 4,
                 "owner": "Consensys-inc-archive",
                 "repo": "quorum-acceptance-tests",
-                "stars": 11,
+                "stars": 10,
                 "topics": [
                   "docker",
                   "features",
@@ -793,7 +793,7 @@
                 "open_issues": 0,
                 "owner": "Consensys-inc-archive",
                 "repo": "quorum",
-                "stars": 4761,
+                "stars": 4760,
                 "topics": [
                   "blockchain",
                   "consensus",
@@ -859,7 +859,7 @@
             "open_issues": 0,
             "owner": "Consensys-inc-archive",
             "repo": "quorum",
-            "stars": 4761,
+            "stars": 4760,
             "topics": [
               "blockchain",
               "consensus",
@@ -889,11 +889,11 @@
             "id": 206414745,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T14:13:47Z",
-            "open_issues": 275,
+            "last_commit": "2026-11-28T16:45:46Z",
+            "open_issues": 278,
             "owner": "besu-eth",
             "repo": "besu",
-            "stars": 1873,
+            "stars": 1874,
             "topics": [
               "besu",
               "blockchain",
@@ -949,7 +949,7 @@
                 "open_issues": 0,
                 "owner": "Consensys-inc-archive",
                 "repo": "quorum",
-                "stars": 4761,
+                "stars": 4760,
                 "topics": [
                   "blockchain",
                   "consensus",
@@ -983,7 +983,7 @@
                 "open_issues": 13,
                 "owner": "Consensys-inc-archive",
                 "repo": "quorum-examples",
-                "stars": 313,
+                "stars": 312,
                 "topics": [
                   "goquorum",
                   "protocols-team-goquorum",
@@ -1116,7 +1116,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:53:03.588Z",
+    "last_updated": "2026-11-28T18:50:45.230Z",
     "original_repository_info": {
       "archived": true,
       "description": "A curated list of awesome softwares, libraries, tools, articles, educational resources, discussion channels and more to build on ConsenSys Quorum.",
